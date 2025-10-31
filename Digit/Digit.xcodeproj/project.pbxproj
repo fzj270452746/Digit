@@ -1,0 +1,576 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		19E61FBC63F77451C30AAE5B /* Pods_Digit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 012A13CF638BCC4C09DD6ED2 /* Pods_Digit.framework */; };
+		28BBC44B2EB4A8BC001321A8 /* NamryeTaoru.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 28BBC44A2EB4A8BC001321A8 /* NamryeTaoru.xcframework */; };
+		FE320E0C2EB10E380021A365 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE320E002EB10E380021A365 /* AppDelegate.swift */; };
+		FE320E0D2EB10E380021A365 /* Digit.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = FE320E022EB10E380021A365 /* Digit.xcdatamodeld */; };
+		FE320E0E2EB10E380021A365 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE320E082EB10E380021A365 /* SceneDelegate.swift */; };
+		FE320E0F2EB10E380021A365 /* DigitImages.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE320E092EB10E380021A365 /* DigitImages.swift */; };
+		FE320E102EB10E380021A365 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = FE320E012EB10E380021A365 /* Assets.xcassets */; };
+		FE320E122EB10E380021A365 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = FE320E052EB10E380021A365 /* LaunchScreen.storyboard */; };
+		FE320E132EB10E380021A365 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = FE320E072EB10E380021A365 /* Main.storyboard */; };
+		FE320E1B2EB1259A0021A365 /* UIViewAnimationExtensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE320E192EB1259A0021A365 /* UIViewAnimationExtensions.swift */; };
+		FE320E202EB10F000021A365 /* MahjongVoyageController.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE320E1A2EB10F000021A365 /* MahjongVoyageController.swift */; };
+		FE320E212EB10F000021A365 /* MahjongVoyageController+Interface.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE320E1B2EB10F000021A365 /* MahjongVoyageController+Interface.swift */; };
+		FE320E222EB10F000021A365 /* MahjongVoyageController+GameLogic.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE320E1C2EB10F000021A365 /* MahjongVoyageController+GameLogic.swift */; };
+		FE320E232EB10F000021A365 /* MahjongVoyageController+iPadAdaptation.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE320E1D2EB10F000021A365 /* MahjongVoyageController+iPadAdaptation.swift */; };
+		FE320E242EB10F000021A365 /* ChromaticleRecordController.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE320E1E2EB10F000021A365 /* ChromaticleRecordController.swift */; };
+		FE320E252EB10F000021A365 /* InstructionVortexController.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE320E1F2EB10F000021A365 /* InstructionVortexController.swift */; };
+		FE320E262EB10F000021A365 /* GameRecordArchiveManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE320E192EB10F000021A365 /* GameRecordArchiveManager.swift */; };
+		FE320E282EB120000021A365 /* WelcomeInitialController.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE320E282EB120010021A365 /* WelcomeInitialController.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		012A13CF638BCC4C09DD6ED2 /* Pods_Digit.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_Digit.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		28BBC44A2EB4A8BC001321A8 /* NamryeTaoru.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; path = NamryeTaoru.xcframework; sourceTree = "<group>"; };
+		45ED93F8260F11EAD2653C0A /* Pods-Digit.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Digit.release.xcconfig"; path = "Target Support Files/Pods-Digit/Pods-Digit.release.xcconfig"; sourceTree = "<group>"; };
+		C58BDA5D9462E24C8FC7F7DA /* Pods-Digit.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Digit.debug.xcconfig"; path = "Target Support Files/Pods-Digit/Pods-Digit.debug.xcconfig"; sourceTree = "<group>"; };
+		FE320DE52EB10E110021A365 /* Digit.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Digit.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		FE320E002EB10E380021A365 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		FE320E012EB10E380021A365 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		FE320E032EB10E380021A365 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		FE320E042EB10E380021A365 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		FE320E062EB10E380021A365 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		FE320E082EB10E380021A365 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		FE320E092EB10E380021A365 /* DigitImages.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DigitImages.swift; sourceTree = "<group>"; };
+		FE320E0B2EB10E380021A365 /* Digit.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = Digit.xcdatamodel; sourceTree = "<group>"; };
+		FE320E192EB10F000021A365 /* GameRecordArchiveManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameRecordArchiveManager.swift; sourceTree = "<group>"; };
+		FE320E192EB1259A0021A365 /* UIViewAnimationExtensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UIViewAnimationExtensions.swift; sourceTree = "<group>"; };
+		FE320E1A2EB10F000021A365 /* MahjongVoyageController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MahjongVoyageController.swift; sourceTree = "<group>"; };
+		FE320E1B2EB10F000021A365 /* MahjongVoyageController+Interface.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MahjongVoyageController+Interface.swift"; sourceTree = "<group>"; };
+		FE320E1C2EB10F000021A365 /* MahjongVoyageController+GameLogic.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MahjongVoyageController+GameLogic.swift"; sourceTree = "<group>"; };
+		FE320E1D2EB10F000021A365 /* MahjongVoyageController+iPadAdaptation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MahjongVoyageController+iPadAdaptation.swift"; sourceTree = "<group>"; };
+		FE320E1E2EB10F000021A365 /* ChromaticleRecordController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChromaticleRecordController.swift; sourceTree = "<group>"; };
+		FE320E1F2EB10F000021A365 /* InstructionVortexController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InstructionVortexController.swift; sourceTree = "<group>"; };
+		FE320E282EB120010021A365 /* WelcomeInitialController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WelcomeInitialController.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		FE320DE22EB10E110021A365 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				19E61FBC63F77451C30AAE5B /* Pods_Digit.framework in Frameworks */,
+				28BBC44B2EB4A8BC001321A8 /* NamryeTaoru.xcframework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		23AA8B5BF15079E6EA85B06D /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				012A13CF638BCC4C09DD6ED2 /* Pods_Digit.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		D65A8B17D7778AFDBA172AFC /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				C58BDA5D9462E24C8FC7F7DA /* Pods-Digit.debug.xcconfig */,
+				45ED93F8260F11EAD2653C0A /* Pods-Digit.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		FE320DDC2EB10E110021A365 = {
+			isa = PBXGroup;
+			children = (
+				FE320E0A2EB10E380021A365 /* Digit */,
+				FE320DE62EB10E110021A365 /* Products */,
+				D65A8B17D7778AFDBA172AFC /* Pods */,
+				23AA8B5BF15079E6EA85B06D /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		FE320DE62EB10E110021A365 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				FE320DE52EB10E110021A365 /* Digit.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		FE320E0A2EB10E380021A365 /* Digit */ = {
+			isa = PBXGroup;
+			children = (
+				FE320E002EB10E380021A365 /* AppDelegate.swift */,
+				FE320E012EB10E380021A365 /* Assets.xcassets */,
+				FE320E022EB10E380021A365 /* Digit.xcdatamodeld */,
+				FE320E032EB10E380021A365 /* Info.plist */,
+				28BBC44A2EB4A8BC001321A8 /* NamryeTaoru.xcframework */,
+				FE320E052EB10E380021A365 /* LaunchScreen.storyboard */,
+				FE320E072EB10E380021A365 /* Main.storyboard */,
+				FE320E082EB10E380021A365 /* SceneDelegate.swift */,
+				FE320E1D2EB125A90021A365 /* Images */,
+				FE320E142EB125740021A365 /* Voyage */,
+				FE320E152EB1257D0021A365 /* Chromaticle */,
+				FE320E162EB125870021A365 /* Instroction */,
+				FE320E1C2EB125A20021A365 /* Manager */,
+				FE320E1A2EB1259A0021A365 /* Animation */,
+				FE320E182EB125940021A365 /* Welcome */,
+			);
+			path = Digit;
+			sourceTree = "<group>";
+		};
+		FE320E142EB125740021A365 /* Voyage */ = {
+			isa = PBXGroup;
+			children = (
+				FE320E1A2EB10F000021A365 /* MahjongVoyageController.swift */,
+				FE320E1B2EB10F000021A365 /* MahjongVoyageController+Interface.swift */,
+				FE320E1C2EB10F000021A365 /* MahjongVoyageController+GameLogic.swift */,
+				FE320E1D2EB10F000021A365 /* MahjongVoyageController+iPadAdaptation.swift */,
+			);
+			path = Voyage;
+			sourceTree = "<group>";
+		};
+		FE320E152EB1257D0021A365 /* Chromaticle */ = {
+			isa = PBXGroup;
+			children = (
+				FE320E1E2EB10F000021A365 /* ChromaticleRecordController.swift */,
+			);
+			path = Chromaticle;
+			sourceTree = "<group>";
+		};
+		FE320E162EB125870021A365 /* Instroction */ = {
+			isa = PBXGroup;
+			children = (
+				FE320E1F2EB10F000021A365 /* InstructionVortexController.swift */,
+			);
+			path = Instroction;
+			sourceTree = "<group>";
+		};
+		FE320E182EB125940021A365 /* Welcome */ = {
+			isa = PBXGroup;
+			children = (
+				FE320E282EB120010021A365 /* WelcomeInitialController.swift */,
+			);
+			path = Welcome;
+			sourceTree = "<group>";
+		};
+		FE320E1A2EB1259A0021A365 /* Animation */ = {
+			isa = PBXGroup;
+			children = (
+				FE320E192EB1259A0021A365 /* UIViewAnimationExtensions.swift */,
+			);
+			path = Animation;
+			sourceTree = "<group>";
+		};
+		FE320E1C2EB125A20021A365 /* Manager */ = {
+			isa = PBXGroup;
+			children = (
+				FE320E192EB10F000021A365 /* GameRecordArchiveManager.swift */,
+			);
+			path = Manager;
+			sourceTree = "<group>";
+		};
+		FE320E1D2EB125A90021A365 /* Images */ = {
+			isa = PBXGroup;
+			children = (
+				FE320E092EB10E380021A365 /* DigitImages.swift */,
+			);
+			path = Images;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		FE320DE42EB10E110021A365 /* Digit */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FE320DFB2EB10E170021A365 /* Build configuration list for PBXNativeTarget "Digit" */;
+			buildPhases = (
+				C0E5967BBE4F845F4CEC4E6F /* [CP] Check Pods Manifest.lock */,
+				FE320DE12EB10E110021A365 /* Sources */,
+				FE320DE22EB10E110021A365 /* Frameworks */,
+				FE320DE32EB10E110021A365 /* Resources */,
+				923A65AD6BA7310B95459CDA /* [CP] Embed Pods Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Digit;
+			productName = Digit;
+			productReference = FE320DE52EB10E110021A365 /* Digit.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		FE320DDD2EB10E110021A365 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1630;
+				LastUpgradeCheck = 1630;
+				TargetAttributes = {
+					FE320DE42EB10E110021A365 = {
+						CreatedOnToolsVersion = 16.3;
+					};
+				};
+			};
+			buildConfigurationList = FE320DE02EB10E110021A365 /* Build configuration list for PBXProject "Digit" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = FE320DDC2EB10E110021A365;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = FE320DE62EB10E110021A365 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				FE320DE42EB10E110021A365 /* Digit */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		FE320DE32EB10E110021A365 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FE320E102EB10E380021A365 /* Assets.xcassets in Resources */,
+				FE320E122EB10E380021A365 /* LaunchScreen.storyboard in Resources */,
+				FE320E132EB10E380021A365 /* Main.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		923A65AD6BA7310B95459CDA /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Digit/Pods-Digit-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Digit/Pods-Digit-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-Digit/Pods-Digit-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		C0E5967BBE4F845F4CEC4E6F /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-Digit-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		FE320DE12EB10E110021A365 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FE320E0C2EB10E380021A365 /* AppDelegate.swift in Sources */,
+				FE320E0D2EB10E380021A365 /* Digit.xcdatamodeld in Sources */,
+				FE320E0E2EB10E380021A365 /* SceneDelegate.swift in Sources */,
+				FE320E0F2EB10E380021A365 /* DigitImages.swift in Sources */,
+				FE320E202EB10F000021A365 /* MahjongVoyageController.swift in Sources */,
+				FE320E212EB10F000021A365 /* MahjongVoyageController+Interface.swift in Sources */,
+				FE320E222EB10F000021A365 /* MahjongVoyageController+GameLogic.swift in Sources */,
+				FE320E1B2EB1259A0021A365 /* UIViewAnimationExtensions.swift in Sources */,
+				FE320E232EB10F000021A365 /* MahjongVoyageController+iPadAdaptation.swift in Sources */,
+				FE320E242EB10F000021A365 /* ChromaticleRecordController.swift in Sources */,
+				FE320E252EB10F000021A365 /* InstructionVortexController.swift in Sources */,
+				FE320E262EB10F000021A365 /* GameRecordArchiveManager.swift in Sources */,
+				FE320E282EB120000021A365 /* WelcomeInitialController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		FE320E052EB10E380021A365 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				FE320E042EB10E380021A365 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		FE320E072EB10E380021A365 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				FE320E062EB10E380021A365 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		FE320DFC2EB10E170021A365 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = C58BDA5D9462E24C8FC7F7DA /* Pods-Digit.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEPLOYMENT_POSTPROCESSING = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Digit/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Mahjong Digit ID";
+				INFOPLIST_KEY_NSUserTrackingUsageDescription = "We will use your data to enhance your user experience and provide personalized advertising services";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.Digit.ido;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		FE320DFD2EB10E170021A365 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 45ED93F8260F11EAD2653C0A /* Pods-Digit.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEPLOYMENT_POSTPROCESSING = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Digit/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Mahjong Digit ID";
+				INFOPLIST_KEY_NSUserTrackingUsageDescription = "We will use your data to enhance your user experience and provide personalized advertising services";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.Digit.ido;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		FE320DFE2EB10E170021A365 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		FE320DFF2EB10E170021A365 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		FE320DE02EB10E110021A365 /* Build configuration list for PBXProject "Digit" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FE320DFE2EB10E170021A365 /* Debug */,
+				FE320DFF2EB10E170021A365 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FE320DFB2EB10E170021A365 /* Build configuration list for PBXNativeTarget "Digit" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FE320DFC2EB10E170021A365 /* Debug */,
+				FE320DFD2EB10E170021A365 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCVersionGroup section */
+		FE320E022EB10E380021A365 /* Digit.xcdatamodeld */ = {
+			isa = XCVersionGroup;
+			children = (
+				FE320E0B2EB10E380021A365 /* Digit.xcdatamodel */,
+			);
+			currentVersion = FE320E0B2EB10E380021A365 /* Digit.xcdatamodel */;
+			path = Digit.xcdatamodeld;
+			sourceTree = "<group>";
+			versionGroupType = wrapper.xcdatamodel;
+		};
+/* End XCVersionGroup section */
+	};
+	rootObject = FE320DDD2EB10E110021A365 /* Project object */;
+}
